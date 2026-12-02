@@ -36,6 +36,7 @@ I am a **researcher at Fraunhofer SCAI** working on **computational microbiome a
 ## 🔗 Connect with me
 
 - [Portfolio](https://jasmeer57.github.io/Portfolio_Jasmeer/)
-- [CV](https://jasmeer57.github.io/Portfolio_Jasmeer/cv/ai-engineer/Jasmeer_Singh_Kalra_AI_Engineer_CV.pdf)
+- [CV — research](https://jasmeer57.github.io/Portfolio_Jasmeer/cv/research/Jasmeer_Singh_Kalra_Research_CV.pdf)
+- [CV — AI engineering](https://jasmeer57.github.io/Portfolio_Jasmeer/cv/ai-engineer/Jasmeer_Singh_Kalra_AI_Engineer_CV.pdf)
 - [ORCID](https://orcid.org/0000-0001-7836-6860)
 - [LinkedIn](https://www.linkedin.com/in/jasmeer-singh/)
