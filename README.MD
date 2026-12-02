@@ -5,9 +5,10 @@ I am a **researcher at Fraunhofer SCAI** working on **computational microbiome a
 ## 🌱 I'm currently working on
 
 - LLM-based information extraction over the full PubMed IBD corpus and ClinicalTrials.gov records
-- Knowledge graphs with biomedical ontologies and evidence-typed edges
+- Benchmarking extraction across open-weight models (Qwen, DeepSeek, Llama, Mistral, Gemma, Phi, GPT-OSS) against the gold-standard DiMB-RE dataset
+- Knowledge graphs with biomedical ontologies and evidence-typed edges, including Microbiome Ontology v1 (OWL, ROBOT)
 - GraphRAG / KG-RAG and agentic LLM services over the graph
-- Multi-modal analysis of GLP-1 response across dietary, biomarker and genotype data
+- Multi-modal analysis of GLP-1 response across dietary, biomarker and genotype data (since Sept 2026)
 
 ## 💬 Ask me about
 
@@ -19,10 +20,10 @@ I am a **researcher at Fraunhofer SCAI** working on **computational microbiome a
 ## 🔧 Technologies & Tools
 
 - **Programming Languages**: Python, SQL, JavaScript
-- **Machine Learning & Statistics**: scikit-learn, XGBoost, PyTorch, SHAP, Optuna, MLflow, pandas, statsmodels
-- **LLM & Retrieval**: vLLM, Hugging Face, RAG, GraphRAG / KG-RAG
+- **Machine Learning & Statistics**: scikit-learn, XGBoost, LightGBM, CatBoost, PyTorch, SHAP, Optuna, MLflow, pandas, statsmodels
+- **LLM & Retrieval**: vLLM, Hugging Face, RAG, GraphRAG / KG-RAG, structured output, model benchmarking
 - **Knowledge Graphs**: OWL, ROBOT, Biolink/RO, Gilda, entity grounding
-- **Tools**: Docker, Git, Linux, SLURM, FastAPI
+- **Tools**: Docker, Git, Linux, SLURM, FastAPI, pytest
 
 ## 📄 Publications
 
